@@ -2,6 +2,13 @@
 
 The Azure Config Util uses a configuration table.
 
+## Access
+
+For editing data, there is currently no utility for easy access, it's best for now to use [Azure Storage Explorer](http://www.cerebrata.com/products/azure-explorer/introduction) *(screenshot below, with sample configuration)*.
+
+![Data Image](http://i.imgur.com/XYoM8CY.png)
+
+
 ## Fields
 
 * `Namespace` - The namespace for your application/suite (default: `default`)
