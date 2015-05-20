@@ -1,6 +1,4 @@
-# Azure Config Util (azure-config-util)
-
-This module is to isolate and make available configuration settings via a centralized Azure Storage Table, as well as provide utility methods for easily accessing features of Azure Storage and SQL.
+This module (azure-config-util) is to isolate and make available configuration settings via a centralized Azure Storage Table, as well as provide utility methods for easily accessing features of Azure Storage and SQL.
 
 ## Configuration Options
 

@@ -1,5 +1,3 @@
-# Configuration Options
-
 ```
 var azureUtil = require('azure-config-util')(options);
 ```

@@ -1,5 +1,3 @@
-# Configuration Table
-
 The Azure Config Util uses a configuration table.
 
 ## Access
